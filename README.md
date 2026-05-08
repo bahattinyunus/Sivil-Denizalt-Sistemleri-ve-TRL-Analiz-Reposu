@@ -1,3 +1,5 @@
+![Sivil Denizaltı Analiz Banner](assets/banner.png)
+
 # 🌊 Sivil Denizaltı Sistemleri & Teknoloji Hazırlık (TRL) Analiz Reposu
 
 Bu repo, küresel sivil denizaltı endüstrisinin teknolojik haritasını çıkarmak, mevcut modelleri asimetrik mühendislik perspektifiyle analiz etmek ve bu sistemlerin **Teknoloji Hazırlık Seviyelerini (TRL)** standartlaştırmak amacıyla oluşturulmuş bir "Mühendislik İstihbarat" merkezidir.
