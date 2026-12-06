@@ -125,3 +125,7 @@ cd Sivil-Denizalt-Sistemleri-ve-TRL-Analiz-Reposu
 ```text
 © 2024 Sivil Denizaltı Analiz Merkezi - Engineering Intelligence for the Deep.
 ```
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
